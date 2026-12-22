@@ -1,0 +1,46 @@
+# Standalone synthetic deployment.
+seed: 2026111307
+privacy:
+  alpha: 2.0
+  theta0: 0.1
+  epsilon: 8.0
+atlas:
+  k: 10
+  bucket_size: 1344
+  initial_regions: 5
+  delta_fit: 0.1
+  min_split_support: 64
+certification:
+  delta_cov: 0.3
+  eta_atlas: 0.004166666666666667
+  eta_mass: 0.05
+routing:
+  gamma: 0.9
+  eta_route: 0.05
+  delta_route: 0.2
+  # Predeclared in increasing cost order.
+  candidates:
+    - {h: 1, p: 1}
+    - {h: 2, p: 1}
+    - {h: 4, p: 1}
+retrieval:
+  fixed_response_budget: 1600
+  direct_reserve: 256
+  ann_path: general
+index:
+  m: 32
+  ef_construction: 200
+  full_depth: 256
+  filtered_depth: 128
+synthetic:
+  dimension: 1024
+  corpus_size: 4096
+  topics: 4
+  documents_per_topic: 384
+  document_noise: 0.04
+  query_noise: 0.002
+  recurring_probability: 0.8
+  structure_queries: 512
+  calibration_queries: 1536
+  routing_queries: 768
+  test_queries: 16
